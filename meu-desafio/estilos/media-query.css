@@ -1,1 +1,63 @@
 @charset "UTF-8";
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    /* Tablet */
+    body {
+        background-image: linear-gradient(to top, #A7C9D7, #06303A);
+    }
+
+    #login {
+        width: 80vw;
+        height: 370px;
+    }
+    #login > #imagem {
+        float: left;
+        width: 30%;
+        height: 100%;
+    }
+
+    #login > #formulario {
+        float: right;
+        width: 70%;
+    }
+
+    #formulario > p {
+        font-size: 1.1em;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    /* Telas maiores */
+    body {
+        background-image: linear-gradient(to top, #A7C9D7, #06303A);
+    }
+
+    #login {
+        width: 80vw;
+        height: 550px;
+    }
+
+    #login > #imagem {
+        float: right;
+        width: 50%;
+        height: 100%;
+    }
+    #login > #formulario {
+        float: left;
+        width: 50%;
+        padding-top: 70px;
+    }
+
+    #formulario > h1 {
+        font-size: 3em;
+        padding-bottom: 5px;
+        
+    }
+
+    #formulario > p {
+        font-size: 1.2em;
+        text-align: center;
+        padding-bottom: 15px;
+    }
+}
